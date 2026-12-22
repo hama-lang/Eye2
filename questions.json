@@ -1,0 +1,1109 @@
+{
+  "title": "Management",
+  "subtitle": "Practice Quiz",
+  "line": "100 MCQs · Management & Organizational Behavior",
+  "tag": "MCQ",
+  "logo": "📊",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Stakeholders are the people whose:",
+      "options": {
+        "A": "Jobs are unrelated to the organization",
+        "B": "Salaries are paid by the government only",
+        "C": "Interests are affected by an organization's activities",
+        "D": "Names appear on the organization's products"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is an internal stakeholder?",
+      "options": {
+        "A": "Employees",
+        "B": "Customers",
+        "C": "Suppliers",
+        "D": "Competitors"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 3,
+      "question": "Which group is classified as an internal stakeholder?",
+      "options": {
+        "A": "Media",
+        "B": "Distributors",
+        "C": "Government regulators",
+        "D": "Board of directors"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "question": "Owners of an organization are classified as:",
+      "options": {
+        "A": "Internal stakeholders",
+        "B": "Task environment stakeholders",
+        "C": "General environment forces",
+        "D": "International forces"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Which of the following is NOT an internal stakeholder?",
+      "options": {
+        "A": "Board of directors",
+        "B": "Suppliers",
+        "C": "Employees",
+        "D": "Owners"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "question": "External stakeholders belong to which two environments?",
+      "options": {
+        "A": "The task and general environments",
+        "B": "The local and private environments",
+        "C": "The financial and family environments",
+        "D": "The internal and personal environments"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "question": "Which of the following is part of the task environment?",
+      "options": {
+        "A": "Sociocultural forces",
+        "B": "Economic forces",
+        "C": "Demographic forces",
+        "D": "Customers"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following is part of the general environment?",
+      "options": {
+        "A": "Competitors",
+        "B": "Economic forces",
+        "C": "Distributors",
+        "D": "Suppliers"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "question": "Those who pay to use an organization's goods or services are called:",
+      "options": {
+        "A": "Customers",
+        "B": "Competitors",
+        "C": "Strategic allies",
+        "D": "Suppliers"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "question": "People or organizations that compete for customers or resources are called:",
+      "options": {
+        "A": "Suppliers",
+        "B": "Distributors",
+        "C": "Lenders",
+        "D": "Competitors"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "question": "A person or organization that helps another organization sell its goods and services to customers is a:",
+      "options": {
+        "A": "Government regulator",
+        "B": "Competitor",
+        "C": "Distributor",
+        "D": "Special-interest group"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "question": "An organization that provides raw materials, services, equipment, labor, or energy to others is a:",
+      "options": {
+        "A": "Competitor",
+        "B": "Customer",
+        "C": "Regulator",
+        "D": "Supplier"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "question": "Two organizations that join forces to gain advantages neither can achieve as well alone are:",
+      "options": {
+        "A": "Direct competitors",
+        "B": "Strategic allies",
+        "C": "Internal owners",
+        "D": "Government regulators"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "question": "Labor unions and professional associations that represent employees are called:",
+      "options": {
+        "A": "Special-interest groups",
+        "B": "Employee organizations",
+        "C": "Financial institutions",
+        "D": "Strategic allies"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "question": "Which of the following is a financial institution?",
+      "options": {
+        "A": "Labor union",
+        "B": "Consumer club",
+        "C": "Trade distributor",
+        "D": "Credit union"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "question": "Groups whose members try to influence specific issues are called:",
+      "options": {
+        "A": "Special-interest groups",
+        "B": "Distributors",
+        "C": "Financial institutions",
+        "D": "Boards of directors"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "question": "Regulatory agencies that set ground rules under which organizations may operate are:",
+      "options": {
+        "A": "Employee organizations",
+        "B": "Government regulators",
+        "C": "Strategic allies",
+        "D": "Suppliers"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "question": "Raising money for a project by collecting many small amounts from many people is called:",
+      "options": {
+        "A": "Outsourcing",
+        "B": "Crowdfunding",
+        "C": "Distribution",
+        "D": "Benchmarking"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "question": "Which force includes unemployment, interest rates, and trade balance?",
+      "options": {
+        "A": "Sociocultural forces",
+        "B": "Economic forces",
+        "C": "Demographic forces",
+        "D": "Technological forces"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "question": "New developments in methods for transforming resources into goods or services are called:",
+      "options": {
+        "A": "Political-legal forces",
+        "B": "Economic forces",
+        "C": "Technological forces",
+        "D": "Demographic forces"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "question": "Influences arising from changes in population characteristics, such as age, are called:",
+      "options": {
+        "A": "Economic forces",
+        "B": "International forces",
+        "C": "Sociocultural forces",
+        "D": "Demographic forces"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "question": "Which of the following is a type of owner?",
+      "options": {
+        "A": "Competitor",
+        "B": "Government regulator",
+        "C": "Sole proprietor",
+        "D": "Distributor"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "question": "Changes in the global economic, political, legal, and technological system are called:",
+      "options": {
+        "A": "Sociocultural forces",
+        "B": "Internal forces",
+        "C": "International forces",
+        "D": "Demographic forces"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "question": "Which of the following is an example of a bank-like institution in the task environment?",
+      "options": {
+        "A": "Labor union",
+        "B": "Interest group",
+        "C": "Media company",
+        "D": "Savings and loan"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "question": "Local communities are part of an organization's:",
+      "options": {
+        "A": "Task environment",
+        "B": "General environment forces",
+        "C": "Internal stakeholders",
+        "D": "Board of directors"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "question": "Workers who also hold ownership in the company where they work are called:",
+      "options": {
+        "A": "Professional associations",
+        "B": "Employee owners",
+        "C": "Private distributors",
+        "D": "Strategic allies"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "question": "Influences and trends from human relationships and values in a society or culture are:",
+      "options": {
+        "A": "Sociocultural forces",
+        "B": "Economic forces",
+        "C": "Technological forces",
+        "D": "Political-legal forces"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "question": "Changes in how politics shape laws, and how laws shape opportunities and threats, are:",
+      "options": {
+        "A": "Sociocultural forces",
+        "B": "Technological forces",
+        "C": "Political-legal forces",
+        "D": "Demographic forces"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "question": "Which of the following is a demographic characteristic?",
+      "options": {
+        "A": "Interest rate",
+        "B": "Trade balance",
+        "C": "Ethnic origin",
+        "D": "Production method"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "question": "A company that sells flour to a bakery is the bakery's:",
+      "options": {
+        "A": "Distributor",
+        "B": "Supplier",
+        "C": "Customer",
+        "D": "Competitor"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "question": "Two coffee shops on the same street trying to attract the same buyers are:",
+      "options": {
+        "A": "Suppliers",
+        "B": "Strategic allies",
+        "C": "Distributors",
+        "D": "Competitors"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "question": "In the stakeholder diagram, which group appears in the innermost circle?",
+      "options": {
+        "A": "The general environment",
+        "B": "International forces",
+        "C": "Internal stakeholders",
+        "D": "The task environment"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 33,
+      "question": "How many steps are in the decision-making process presented in the lecture?",
+      "options": {
+        "A": "Five",
+        "B": "Nine",
+        "C": "Seven",
+        "D": "Three"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "question": "What is the first step in the decision-making process?",
+      "options": {
+        "A": "Situation identification",
+        "B": "Information search",
+        "C": "Feedback",
+        "D": "Decision taking"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "question": "What is the last step in the decision-making process?",
+      "options": {
+        "A": "Decision implementation",
+        "B": "Feedback",
+        "C": "Situation identification",
+        "D": "Alternatives evaluation"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "question": "Which step involves clearly defining what needs to be decided?",
+      "options": {
+        "A": "Situation identification",
+        "B": "Alternatives evaluation",
+        "C": "Decision implementation",
+        "D": "Feedback"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "question": "Which step involves collecting relevant data, facts, and insights?",
+      "options": {
+        "A": "Decision implementation",
+        "B": "Feedback",
+        "C": "Decision taking",
+        "D": "Information search"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 38,
+      "question": "Which step involves brainstorming possible courses of action?",
+      "options": {
+        "A": "Feedback",
+        "B": "Alternatives evaluation",
+        "C": "Alternatives determination",
+        "D": "Situation identification"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "question": "Which step involves judging each option based on criteria such as risks and costs?",
+      "options": {
+        "A": "Information search",
+        "B": "Decision implementation",
+        "C": "Alternatives evaluation",
+        "D": "Alternatives determination"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 40,
+      "question": "Which step involves selecting the option with the highest probability of success?",
+      "options": {
+        "A": "Feedback",
+        "B": "Situation identification",
+        "C": "Information search",
+        "D": "Decision taking"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "question": "Which step involves putting the chosen decision into action?",
+      "options": {
+        "A": "Information search",
+        "B": "Alternatives determination",
+        "C": "Decision taking",
+        "D": "Decision implementation"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "question": "Which step evaluates the effectiveness of a decision after it is carried out?",
+      "options": {
+        "A": "Alternatives evaluation",
+        "B": "Feedback",
+        "C": "Decision taking",
+        "D": "Situation identification"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "question": "Which of the following is a characteristic of managerial decisions?",
+      "options": {
+        "A": "Complete certainty",
+        "B": "Total agreement",
+        "C": "Uncertainty",
+        "D": "Simplicity"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "question": "Decisions that have been encountered and made before are called:",
+      "options": {
+        "A": "Nonprogrammed decisions",
+        "B": "Programmed decisions",
+        "C": "Conflicting decisions",
+        "D": "Uncertain decisions"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "question": "New, novel, and complex decisions with no proven answers are:",
+      "options": {
+        "A": "Nonprogrammed decisions",
+        "B": "Programmed decisions",
+        "C": "Certain decisions",
+        "D": "Routine decisions"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "question": "The state in which decision makers have accurate and comprehensive information is:",
+      "options": {
+        "A": "Conflict",
+        "B": "Certainty",
+        "C": "Risk",
+        "D": "Uncertainty"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "question": "The state in which decision makers have insufficient information is:",
+      "options": {
+        "A": "Uncertainty",
+        "B": "Certainty",
+        "C": "Structure",
+        "D": "Feedback"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "question": "The state in which success is less than 100 percent likely and losses may occur is:",
+      "options": {
+        "A": "Structure",
+        "B": "Certainty",
+        "C": "Risk",
+        "D": "Implementation"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 49,
+      "question": "Opposing pressures from different sources are known as:",
+      "options": {
+        "A": "Conflict",
+        "B": "Feedback",
+        "C": "Brainstorming",
+        "D": "Certainty"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "question": "Information in the second step should be collected from:",
+      "options": {
+        "A": "Internal sources only",
+        "B": "External sources only",
+        "C": "Both internal and external sources",
+        "D": "Personal guesses only"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 51,
+      "question": "Which of the following is one of the four characteristics of managerial decisions?",
+      "options": {
+        "A": "Lack of products",
+        "B": "Lack of employees",
+        "C": "Lack of customers",
+        "D": "Lack of structure"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 52,
+      "question": "Which step comes immediately after information search?",
+      "options": {
+        "A": "Alternatives determination",
+        "B": "Decision taking",
+        "C": "Situation identification",
+        "D": "Alternatives evaluation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 53,
+      "question": "Which step comes immediately before decision taking?",
+      "options": {
+        "A": "Feedback",
+        "B": "Information search",
+        "C": "Decision implementation",
+        "D": "Alternatives evaluation"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 54,
+      "question": "Which step comes immediately after decision taking?",
+      "options": {
+        "A": "Decision implementation",
+        "B": "Alternatives determination",
+        "C": "Alternatives evaluation",
+        "D": "Feedback"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 55,
+      "question": "Which of the following is NOT one of the four characteristics of managerial decisions?",
+      "options": {
+        "A": "Lack of structure",
+        "B": "Risk",
+        "C": "Conflict",
+        "D": "Certainty"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 56,
+      "question": "Which of the following is a criterion mentioned for evaluating alternatives?",
+      "options": {
+        "A": "Color of the product",
+        "B": "Feasibility",
+        "C": "Length of the report",
+        "D": "Popularity of the manager"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 57,
+      "question": "The key feature of uncertainty is:",
+      "options": {
+        "A": "Complete information",
+        "B": "A routine rule",
+        "C": "A guaranteed result",
+        "D": "Insufficient information"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 58,
+      "question": "Control involves monitoring performance and comparing it with:",
+      "options": {
+        "A": "The personal opinions of customers only",
+        "B": "Previously set standards or goals",
+        "C": "The salaries paid by other firms",
+        "D": "The size of the office building"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 59,
+      "question": "Control is any process that directs the activities of individuals toward:",
+      "options": {
+        "A": "Increasing personal conflicts",
+        "B": "Achieving organizational goals",
+        "C": "Reducing communication",
+        "D": "Avoiding all planning"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 60,
+      "question": "Which management function is closely associated with control?",
+      "options": {
+        "A": "Selling",
+        "B": "Packaging",
+        "C": "Planning",
+        "D": "Advertising"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 61,
+      "question": "Which of the following is a sign that a company lacks controls?",
+      "options": {
+        "A": "Lax top management",
+        "B": "Good information systems",
+        "C": "Clear written policies",
+        "D": "Regular reviews"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 62,
+      "question": "What is the first step in the control process?",
+      "options": {
+        "A": "Comparing performance",
+        "B": "Measuring performance",
+        "C": "Setting performance standards",
+        "D": "Taking corrective action"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 63,
+      "question": "Targets that establish desired performance levels are called:",
+      "options": {
+        "A": "Deviations",
+        "B": "Standards",
+        "C": "Reports",
+        "D": "Exceptions"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 64,
+      "question": "Which of the following is a common measure of performance standards?",
+      "options": {
+        "A": "Office color",
+        "B": "Company slogan",
+        "C": "Nationality",
+        "D": "Quantity"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 65,
+      "question": "What is the second step of the control process?",
+      "options": {
+        "A": "Comparing with the standard",
+        "B": "Setting standards",
+        "C": "Taking corrective action",
+        "D": "Measuring performance"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 66,
+      "question": "Which of the following is a source of performance data?",
+      "options": {
+        "A": "Written reports",
+        "B": "Product colors",
+        "C": "Building designs",
+        "D": "Company logos"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 67,
+      "question": "In the third step of control, performance is compared with the:",
+      "options": {
+        "A": "Standard",
+        "B": "Employee's age",
+        "C": "Customer's address",
+        "D": "Competitor's logo"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 68,
+      "question": "The principle of exception focuses managers' attention on:",
+      "options": {
+        "A": "Every routine detail equally",
+        "B": "Significant deviations from expected results",
+        "C": "Personal matters of employees",
+        "D": "Only results that match the standard exactly"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 69,
+      "question": "The fourth step of the control process involves:",
+      "options": {
+        "A": "Setting the first performance standards",
+        "B": "Ignoring significant deviations",
+        "C": "Collecting oral reports only",
+        "D": "Taking action to correct problems and reinforce successes"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 70,
+      "question": "The best corrective action depends on the:",
+      "options": {
+        "A": "Manager's favorite method",
+        "B": "Nature of the problem",
+        "C": "Age of the company",
+        "D": "Number of competitors"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 71,
+      "question": "If performance meets standards, the manager should:",
+      "options": {
+        "A": "Take corrective action",
+        "B": "Stop measuring performance",
+        "C": "Reinforce and continue work",
+        "D": "Remove all standards"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 72,
+      "question": "If performance does not meet standards, the manager should:",
+      "options": {
+        "A": "Reinforce and continue unchanged",
+        "B": "Cancel the organizational goals",
+        "C": "Take corrective action",
+        "D": "Ignore the result"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 73,
+      "question": "Standards can be set for:",
+      "options": {
+        "A": "Financial activities only",
+        "B": "Top management only",
+        "C": "Production activities only",
+        "D": "Any organizational activity"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 74,
+      "question": "Which of the following lists the four common measures of performance standards?",
+      "options": {
+        "A": "Planning, organizing, leading, and controlling",
+        "B": "Age, gender, income, and education",
+        "C": "Quantity, quality, cost, and time used",
+        "D": "Price, place, product, and promotion"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 75,
+      "question": "Which of the following is one of the purposes of standards?",
+      "options": {
+        "A": "Removing the need for goals",
+        "B": "Motivating performance",
+        "C": "Hiding actual results",
+        "D": "Replacing all employees"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 76,
+      "question": "Standards serve as benchmarks against which to assess:",
+      "options": {
+        "A": "Brand popularity",
+        "B": "Office location",
+        "C": "Consumer nationality",
+        "D": "Actual performance"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 77,
+      "question": "Which of the following is NOT listed as a way to provide performance data?",
+      "options": {
+        "A": "Random guessing",
+        "B": "Oral reports",
+        "C": "Written reports",
+        "D": "Personal observation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 78,
+      "question": "What does the abbreviation BATNA stand for?",
+      "options": {
+        "A": "Best Alternative To a Negotiated Agreement",
+        "B": "Best Approach To Negotiating Agreements",
+        "C": "Basic Agreement Taken in a Negotiated Arrangement",
+        "D": "Balanced Alternative To a New Agreement"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 79,
+      "question": "When should preparation for a negotiation occur?",
+      "options": {
+        "A": "When the negotiation is about to end",
+        "B": "Before the negotiation begins",
+        "C": "Only after an agreement is signed",
+        "D": "After the first offer is rejected"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 80,
+      "question": "According to best practices, negotiators should set aspirations that are:",
+      "options": {
+        "A": "Unclear and changeable",
+        "B": "High and impossible",
+        "C": "High but achievable",
+        "D": "Low and very easy"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 81,
+      "question": "Strong negotiators walk away when:",
+      "options": {
+        "A": "Any offer is made for the first time",
+        "B": "The other party asks a question",
+        "C": "The meeting takes more than one hour",
+        "D": "No agreement is better than a poor agreement"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 82,
+      "question": "People tend to view the world in a manner that is:",
+      "options": {
+        "A": "Always objective",
+        "B": "Fully neutral",
+        "C": "Completely selfless",
+        "D": "Self-serving"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 83,
+      "question": "Most negotiators believe power is important because it gives:",
+      "options": {
+        "A": "Both parties identical outcomes",
+        "B": "One negotiator an advantage over the other",
+        "C": "Each side less information",
+        "D": "The audience control of the deal"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 84,
+      "question": "How many major types of power are identified?",
+      "options": {
+        "A": "Five",
+        "B": "Three",
+        "C": "Nine",
+        "D": "Seven"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 85,
+      "question": "Which type of power comes from having unique, in-depth information about a subject?",
+      "options": {
+        "A": "Reward power",
+        "B": "Referent power",
+        "C": "Expert power",
+        "D": "Coercive power"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 86,
+      "question": "Which type of power comes from being able to reward others for doing what needs to be done?",
+      "options": {
+        "A": "Expert power",
+        "B": "Coercive power",
+        "C": "Reward power",
+        "D": "Legitimate power"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 87,
+      "question": "Which type of power comes from being able to punish others?",
+      "options": {
+        "A": "Coercive power",
+        "B": "Reward power",
+        "C": "Referent power",
+        "D": "Expert power"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 88,
+      "question": "Which type of power comes from holding an office or a formal title?",
+      "options": {
+        "A": "Legitimate power",
+        "B": "Expert power",
+        "C": "Referent power",
+        "D": "Reward power"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 89,
+      "question": "Which type of power comes from the respect a person commands?",
+      "options": {
+        "A": "Coercive power",
+        "B": "Reward power",
+        "C": "Referent power",
+        "D": "Legitimate power"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 90,
+      "question": "The process by which individuals connect to their environment is called:",
+      "options": {
+        "A": "Persuasion",
+        "B": "Preparation",
+        "C": "Perception",
+        "D": "Projection"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 91,
+      "question": "Assigning attributes to a person based on their social or demographic category is:",
+      "options": {
+        "A": "Halo effect",
+        "B": "Selective perception",
+        "C": "Stereotyping",
+        "D": "Projection"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 92,
+      "question": "Using only information that supports a prior belief is called:",
+      "options": {
+        "A": "Halo effect",
+        "B": "Selective perception",
+        "C": "Stereotyping",
+        "D": "Projection"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 93,
+      "question": "Assigning to others the characteristics that you possess yourself is called:",
+      "options": {
+        "A": "Selective perception",
+        "B": "Projection",
+        "C": "Stereotyping",
+        "D": "Halo effect"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 94,
+      "question": "Compared with a mood, an emotion is usually:",
+      "options": {
+        "A": "Longer lasting",
+        "B": "More intense",
+        "C": "More subtle",
+        "D": "More general"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 95,
+      "question": "In research, negotiators are portrayed as:",
+      "options": {
+        "A": "Emotional beings who lack any control",
+        "B": "Passive observers who avoid decisions",
+        "C": "Random actors who never calculate",
+        "D": "Rational beings who are calm and in control"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 96,
+      "question": "In team negotiations, one member should be designated to:",
+      "options": {
+        "A": "Monitor the walkaway point",
+        "B": "Accept every offer immediately",
+        "C": "Replace the other party's team",
+        "D": "Prevent any dialogue between sides"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 97,
+      "question": "Which of the following is NOT one of the five broad groupings of power sources?",
+      "options": {
+        "A": "Relationship-based sources of power",
+        "B": "Contextual sources of power",
+        "C": "Informational sources of power",
+        "D": "Seasonal sources of power"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 98,
+      "question": "Structural power is based on:",
+      "options": {
+        "A": "Personality and individual differences",
+        "B": "Position in an organization",
+        "C": "Unique information about a subject",
+        "D": "A temporary positive mood"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 99,
+      "question": "Which duration best describes an emotion?",
+      "options": {
+        "A": "Hours to weeks",
+        "B": "Seconds to minutes",
+        "C": "Several weeks",
+        "D": "Several days"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 100,
+      "question": "Positive emotions in negotiation generally lead to:",
+      "options": {
+        "A": "Positive consequences",
+        "B": "Negative consequences",
+        "C": "A forced walkaway",
+        "D": "No negotiation process"
+      },
+      "answer": "A"
+    }
+  ]
+}
